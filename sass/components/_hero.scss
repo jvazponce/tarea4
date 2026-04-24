@@ -1,0 +1,76 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    @include breakpoint(tablet){
+        justify-content: flex-start;
+        align-items: start;
+        text-align: left;
+        margin-top: 90px;
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+    @include breakpoint(desktop){
+        justify-content: flex-start;
+        align-items: start;
+        text-align: left;
+        margin-top: 130px;
+        margin-left: 165px;
+        margin-right: 165px;
+        
+        
+    }
+
+    &__content{
+        border-bottom: 2px solid $gray;
+        padding-bottom: 80px;
+        margin: 0 16px;
+        @include breakpoint(desktop){
+            margin: 0;
+            padding-bottom: 210px;
+        }
+        h1{
+            margin-bottom: 24px;
+            @include breakpoint(tablet){
+                margin-bottom: 60px;
+                max-width: 62%;
+                span{
+                    border-bottom: 6px solid $green;
+                }
+            }
+            @include breakpoint(desktop){
+                margin-bottom: 60px;
+                max-width: 60%;
+                font-size: 88px;
+                line-height: 88px;
+                letter-spacing: -2.5px;
+                margin-right: 400px;
+                margin-bottom: 40px;
+                span{
+                    border-bottom: 6px solid $green;
+                }
+            }
+        }
+        p{
+            margin-bottom: 24px;
+            @include breakpoint(tablet){
+                margin-bottom: 34px;
+                max-width: 65%;
+            }
+            @include breakpoint(desktop){
+                margin-bottom: 65px;
+                max-width: 35%;
+                font-size: 18px;
+                line-height: 28px;
+
+            }
+        }
+
+        
+    }
+    
+    
+
+}

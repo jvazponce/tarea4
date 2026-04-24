@@ -1,0 +1,80 @@
+.experience{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 0px 16px;
+    padding: 40px 0px;
+    border-bottom: 2px solid $gray;
+    @include breakpoint(tablet){
+            display: block;
+            margin: 0 30px;
+            text-align: left;
+            border-bottom: none;
+
+        }
+        @include breakpoint(desktop){
+            display: block;
+            margin: 0 165px;
+            text-align: left;
+            border-bottom: none;
+
+        }
+        
+
+    &__container{
+        @include breakpoint(tablet){
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+        @include breakpoint(desktop){
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 58px;
+        }
+    }
+
+    &::after{
+        content: url(../img/ovals.svg);
+        position: absolute;
+        bottom: -510px;
+        left: 200px;
+        z-index: -1;
+        @include breakpoint(tablet){
+            bottom: 100px;
+            left: 600px;
+        }
+        @include breakpoint(desktop){
+            top: 1077px;
+            left: 1150px;
+        }
+    }
+    &__lenguage{
+        margin-bottom: 24px;
+        &:last-of-type{
+            margin-bottom: 0px;
+        }
+    }
+    h2{
+        color: white;
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 40px;
+        letter-spacing: -1.5px;
+        @include breakpoint(tablet){
+            font-size: 48px;
+            line-height: 56px;
+            
+        }
+        @include breakpoint(tablet){
+            font-size: 48px;
+            line-height: 56px;
+            
+        }
+
+    }
+    p{
+        color: white;
+        font-size: 16px;
+        line-height: 26px;
+    }
+}

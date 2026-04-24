@@ -1,0 +1,140 @@
+.projects{
+    
+    &__header{
+        display: flex;
+        justify-content: space-between;
+        padding: 80px 16px 40px 16px ;
+        
+        @include breakpoint(tablet){
+                align-items: center;
+
+            }
+            @include breakpoint(desktop){
+                align-items: center;
+                margin: 0 150px;
+                padding-left: 0;
+                padding-right: 0;
+                text-align: center;
+
+            }
+        
+        h2{
+            color: white;
+            font-size: 40px;
+            line-height: 40px;
+            font-weight: bold;
+            letter-spacing: -2.05px;
+            @include breakpoint(tablet){
+                font-size: 72px;
+                line-height: 72px;
+
+            }
+            @include breakpoint(desktop){
+                font-size: 72px;
+                line-height: 72px;
+
+            }
+        }
+
+    }
+    article{
+        margin: 0 16px;
+        img{
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            @include breakpoint(desktop){
+                max-width: 540px;
+                height: 400px;
+                transition: filter 0.3s ease;
+                
+            }
+            
+        }
+        h3{
+            color: white;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 32px;
+            font-style: bold;
+            margin-bottom: 7px;
+        }
+        .files{
+            display: flex;
+            gap: 18px;
+            margin-bottom: 20px;
+            a{
+                text-decoration: none;
+                color: $gray;
+                font-weight: 500;
+                font-style: medium;
+                font-size: 18px;
+                line-height: 28px;
+            }
+        }
+        .buttons{
+            
+            display: flex;
+            
+            gap: 30px;
+            margin-bottom: 40px;
+            
+            @include breakpoint(desktop){
+                position: relative;
+                flex-direction: column;
+                max-width: 140px;
+                bottom: 360px;
+                left: 200px;
+                display: flex;
+                text-align: center;
+                opacity: 0;
+                
+
+
+                
+            }
+            
+            
+        }
+
+
+    }
+
+}
+
+.projects__column{
+        @include breakpoint(tablet){
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 100px;
+        }
+        @include breakpoint(desktop){
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 100px;
+            margin-left: 140px;
+            margin-right: 165px;
+            gap: 15px;
+            position: relative;
+            
+        }
+
+    }
+
+
+.hover{
+    @include breakpoint(desktop){
+        margin-bottom: 0;
+        
+        &:hover{
+            img{
+                filter: brightness(25%);
+            }
+            .buttons{
+                opacity: 1;
+                margin-bottom: 0;
+            }
+
+        }
+    }
+}

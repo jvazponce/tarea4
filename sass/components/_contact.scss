@@ -1,0 +1,153 @@
+.contact{
+    
+    
+    text-align: center;
+    
+    background-color: $dark-gray;
+    @include breakpoint(tablet){
+        padding: 0 160px;
+        
+        background-image: url(../img/ovals.svg);
+        background-position: bottom 30px left -400px;
+        background-repeat: no-repeat;
+    }
+    @include breakpoint(desktop){
+        padding: 0 160px;
+        
+        background-image: url(../img/ovals.svg);
+        background-position: bottom 57px left -250px;
+        background-repeat: no-repeat;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 220px;
+        padding: 85px 160px;
+        text-align: left;
+        
+    }
+    
+   
+    h2{
+        font-size: 40px;
+        color: white;
+        line-height: 40px;
+        letter-spacing: -1.14px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        @include breakpoint(tablet){
+                font-size: 72px;
+                line-height: 72px;
+                letter-spacing: -2.05px;
+                padding-top: 60px;
+
+            }
+            @include breakpoint(desktop){
+                font-size: 88px;
+                line-height: 88px;
+                letter-spacing: -2.5px;
+                
+                margin-bottom: 36px;
+
+            }
+    }
+    p{
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 26px;
+        color: $gray;
+        
+        margin: 0 16px 50px 16px ;
+        @include breakpoint(tablet){
+                font-size: 18px;
+                line-height: 28px;
+                
+
+            }
+            @include breakpoint(desktop){
+                font-size: 18px;
+                line-height: 28px;
+
+                
+
+            }
+    }
+    
+    
+    
+    &__input{
+        
+        display: flex;
+        flex-direction: column;
+        background-color: $dark-gray;
+        background-image: url(../img/ovals.svg);
+        background-position: bottom 60px right 200px ;
+        background-repeat: no-repeat;
+        @include breakpoint(tablet){
+            background-image: none;
+        }
+        @include breakpoint(desktop){
+            background-image: none;
+        }
+            
+        
+        .invalid-input{
+            color: $orange;
+            font-size: 12px;
+            line-height: 16px;
+            letter-spacing: -0.17px;
+            text-align: end;
+            margin-right: 16px;
+            display: none;
+        }
+        
+        
+        input{
+            border-radius: 0;
+            background-color: transparent;
+            
+            border: 0;
+            border-bottom: 2px solid $gray;
+            padding-bottom: 16px;
+            margin-left: 16px;
+            margin-right: 16px;
+            margin-top: 32px;
+            font-size: 16px;
+            line-height: 26px;
+            font-weight: 500;
+            letter-spacing: -0.22px;
+            outline: none;
+            color: white;
+            
+            
+            &:focus{
+                
+                border-bottom: 2px solid $green;
+                
+            }
+            &:user-invalid{
+                border-bottom: 2px solid $orange;
+            }
+            &:user-invalid + .invalid-input{
+                display: block;
+            }
+            
+            
+            &:last-of-type{
+                padding-bottom: 80px;
+                
+
+            }
+            
+        }
+        button{
+            align-self: flex-end;
+            margin-right: 16px;
+            cursor: pointer;
+            margin-bottom: 80px;
+            margin-top: 32px;
+            
+        }
+        
+    }
+    
+
+}

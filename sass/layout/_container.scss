@@ -1,0 +1,33 @@
+.container{
+   
+    
+
+    @include breakpoint(desktop){
+        margin: 0;
+    }
+       
+
+    
+}
+
+.container__header{
+    background-image: linear-gradient(to bottom, rgba(36, 36, 36, 0),rgba(36, 36, 36, 1));
+    @include breakpoint(tablet){
+        display: flex;
+        justify-content: space-between;
+        background-image: none;
+        margin: 30px;
+        align-content: center;
+       
+    }
+    @include breakpoint(desktop){
+        display: flex;
+        justify-content: space-between;
+        background-image: none;
+        
+        align-content: center;
+       
+    }
+}
+
+    

@@ -1,0 +1,8 @@
+.link{
+    @include link();
+}
+
+.button{
+    @include button();
+}
+

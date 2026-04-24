@@ -1,0 +1,100 @@
+header{
+    display: flex;
+    justify-content: center;
+    @include breakpoint(tablet){
+        display: block;
+        
+    }
+    @include breakpoint(desktop){
+        display: block;
+        margin: 0 165px;
+        
+    }
+    &::after{
+        content: url(../img/ovals.svg);
+        position: absolute;
+        top: 17%;
+        right: 60%;
+        z-index: -1;
+        @include breakpoint (tablet){
+            top: 12%;
+            right: 65%;
+
+        }
+        @include breakpoint (desktop){
+            top: 133px;
+            left: -100px;
+
+        }
+    }
+    &::before{
+        content: url(../img/circle.svg);
+        position: absolute;
+        top: 30%;
+        right: -15%;
+        z-index: -1;
+        @include breakpoint (tablet){
+            z-index: 0;
+            top: 41%;
+            right: -50px;
+
+        }
+        @include breakpoint (desktop){
+            z-index: 0;
+            top: 521px;
+            right: 545px;
+
+        }
+    }
+
+
+    .logo img{
+        height: 32px;
+        width: 129px;
+        margin: 20px 12px;
+        @include breakpoint (tablet){
+            margin: 0;
+            width: 172px;
+
+        }
+        @include breakpoint (desktop){
+            margin: 0;
+            width: 172px;
+
+        }
+    }
+    .social{
+        display: flex;
+        gap: 25px;
+        margin-bottom: 50px;
+        @include breakpoint(desktop){
+            margin-right: 20px;
+        }
+    }
+    .headshot{
+        height: 242px;
+        width: auto;
+        @include breakpoint(tablet){
+            position: absolute;
+            top: 0px;
+            right: 0;
+            height: 486px;
+            width: auto;
+            z-index: -1;
+            background-color: #242424;
+            padding-top: 140px;
+            
+        }
+        @include breakpoint(desktop){
+            position: absolute;
+            top: 0;
+            right: 165px;
+            height: 720px;
+            width: 444.87px;
+            z-index: -1;
+            background-color: #242424;
+            padding-top: 140px;
+            
+        }
+    }
+}
